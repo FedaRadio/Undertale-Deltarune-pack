@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "pause1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/pause",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

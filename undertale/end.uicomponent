@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "end1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/end",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

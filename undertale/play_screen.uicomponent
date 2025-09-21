@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "play_screen1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/play_screen",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

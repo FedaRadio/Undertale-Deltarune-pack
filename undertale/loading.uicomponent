@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "loading1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/loading",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

@@ -1,0 +1,16 @@
+
+{
+  "namespace": "ut_bg",
+   "nether0": {
+   "type": "image",
+   "anchor_from": "center",
+   "anchor_to": "center",
+   "size": [ "100%", "100%" ],
+   "uv": "",
+     "controls": [
+      {
+        "bg@ut.main_load1": {
+       }
+     }
+   ]
+ }

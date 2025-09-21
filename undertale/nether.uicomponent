@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "nether1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/nether",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

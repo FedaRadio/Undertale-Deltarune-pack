@@ -1,0 +1,15 @@
+{
+  "namespace": "ut_bg",
+   "play_screen0": {
+   "type": "image",
+   "anchor_from": "center",
+   "anchor_to": "center",
+   "size": [ "100%", "100%" ],
+   "uv": "",
+     "controls": [
+      {
+        "bg@ut.play_screen1": {
+       }
+     }
+   ]
+ }

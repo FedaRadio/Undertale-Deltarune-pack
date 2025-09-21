@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "settings1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/settings",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

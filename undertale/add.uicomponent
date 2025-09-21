@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "add1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/addserver",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

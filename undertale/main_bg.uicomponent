@@ -1,0 +1,9 @@
+{
+  "namespace": "ut",
+   "main_bg1": {
+    "type": "image",
+    "fill": true,
+    "texture": "undertale/main_bg",
+    "uv_size": [ "100%c", "100%" ]
+  }
+}

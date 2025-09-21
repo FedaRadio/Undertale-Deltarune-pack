@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "§4Undertale_Deltarune[F.E.D.A]",
+        "name": "§l§4Undertale/Deltarune pack | v1.0.7 MC 1.21.X",
+        "uuid": "b1332986-e456-42a0-9860-0f92ff4d5809",
+        "version": [1, 0, 3],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+			"description": "§4Undertale_Deltarune_§G[F.E.D.A]",
+            "type": "resources",
+            "uuid": "548c4d88-13fd-4242-ad4a-22ded55f5c4f",
+            "version": [1, 0, 3]
+        }
+    ]
+}

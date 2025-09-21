@@ -1,0 +1,33 @@
+{
+  "ui_defs": [
+   "undertale/main_bg.uicomponent",
+   "undertale/main_bg.uidata",
+
+   "undertale/settings.uicomponent",
+   "undertale/settings.uidata",
+
+   "undertale/play_screen.uicomponent",
+   "undertale/play_screen.uidata",
+
+   "undertale/loading.uicomponent",
+   "undertale/loading.uidata",
+
+   "undertale/main_load.uicomponent",
+   "undertale/main_load.uidata",
+   
+   "undertale/nether.uicomponent",
+   "undertale/nether.uidata",
+   
+   "undertale/end.uicomponent",
+   "undertale/end.uidata",
+   
+   "undertale/pause.uicomponent",
+   "undertale/pause.uidata",
+   
+   "undertale/add.uicomponent",
+   "undertale/add.uidata",
+
+   "undertale/change_skin.uicomponent",
+   "undertale/change_skin.uidata"
+  ]
+}
